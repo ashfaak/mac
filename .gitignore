@@ -1,0 +1,5 @@
+# Local-only files: private originals and the script that builds docs/ from them.
+/index.html
+/listings.json
+/build_public.py
+__pycache__/
